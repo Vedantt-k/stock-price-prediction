@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.dll
+.env
+.DS_Store
+.vscode/
